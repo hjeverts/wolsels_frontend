@@ -64,7 +64,7 @@ jobs:
           ref: ${{ needs.resolve.outputs.sha }}
       - uses: actions/setup-node@v5
         with:
-          node-version: 24
+          node-version: 26
           cache: npm
       - run: npm ci
       - run: npx ng test --watch=false
